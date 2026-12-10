@@ -23,6 +23,4 @@ go run .
 ## 注意
 
 go-mysql-server はMySQL互換のエンジンであり、本物のmysqldではない。
-`AUTO_INCREMENT` や基本的なSQLは動くが、本番固有の挙動（ストレージエンジン、
-照合順序の細部、一部の機能）は差異があり得る。本番同等性が必要なテストは
-testcontainers 等で本物のmysqldを使い分けること。
+本番との差異と使い分けの指針は [docs/production-diff.md](docs/production-diff.md) を参照。
